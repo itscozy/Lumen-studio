@@ -690,7 +690,6 @@ export class GLRenderer {
         options.format === 'png' ? undefined : options.quality
       );
     });
-    gl.getExtension('WEBGL_lose_context')?.loseContext();
     return blob;
   }
 
