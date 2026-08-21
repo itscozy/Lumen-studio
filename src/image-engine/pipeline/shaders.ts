@@ -14,7 +14,9 @@ void main() {
 `;
 
 /** Shared math: color space conversion, hue-band weighting, hashing. Prepended to shaders that need it. */
-export const GLSL_COMMON = `
+export const GLSL_COMMON = `#version 300 es
+precision highp float;
+
 float luminance(vec3 c) {
   return dot(c, vec3(0.2126, 0.7152, 0.0722));
 }
